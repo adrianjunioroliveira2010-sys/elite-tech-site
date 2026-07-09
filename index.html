@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Tech — Desenvolvimento Web</title>
+  <meta name="description" content="Elite Tech: sites profissionais, rápidos e sob medida. Landing pages, sites institucionais e lojas virtuais.">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon-512.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Open Graph / preview ao compartilhar o link -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Elite Tech">
+  <meta property="og:title" content="Elite Tech — Desenvolvimento Web">
+  <meta property="og:description" content="Sites profissionais, rápidos e sob medida: landing pages, sites institucionais e lojas virtuais.">
+  <meta property="og:image" content="https://adrianjunioroliveira2010-sys.github.io/elite-tech-site/assets/og-image.jpg">
+  <meta property="og:url" content="https://adrianjunioroliveira2010-sys.github.io/elite-tech-site/">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Elite Tech — Desenvolvimento Web">
+  <meta name="twitter:description" content="Sites profissionais, rápidos e sob medida: landing pages, sites institucionais e lojas virtuais.">
+  <meta name="twitter:image" content="https://adrianjunioroliveira2010-sys.github.io/elite-tech-site/assets/og-image.jpg">
+</head>
+<body>
+
+  <canvas id="particles" class="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#topo" class="brand">
+        <img src="assets/logo.png" alt="Elite Tech" class="brand__logo">
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#portfolio" class="nav__link">Portfólio</a>
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#contato" class="nav__link nav__link--cta">Contato</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="topo">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Desenvolvimento web sob medida</p>
+
+          <h1 class="hero__title">
+            Sites que colocam<br>
+            sua marca no nível <span class="text-gradient">Elite</span>.
+          </h1>
+
+          <p class="hero__subtitle">
+            Crio sites rápidos, bonitos e funcionais pra negócios que querem
+            parar de perder cliente por causa de uma presença digital fraca.
+          </p>
+
+          <div class="hero__actions">
+            <button type="button" class="btn btn--primary" data-open-form>Preencher formulário</button>
+            <a href="#portfolio" class="btn btn--ghost">Ver portfólio</a>
+          </div>
+        </div>
+
+        <div class="hero__terminal">
+          <div class="terminal">
+            <div class="terminal__bar">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <span class="terminal__title">elite-tech.js</span>
+            </div>
+            <pre class="terminal__body"><code id="typedCode"></code><span class="cursor">&#9608;</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <p class="section__eyebrow">O que eu faço</p>
+        <h2 class="section__title">Serviços</h2>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M4 4h16v16H4z" opacity=".25"/>
+                <path d="M4 9h16"/>
+                <path d="M9 21V9"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Landing Pages</h3>
+            <p class="card__text">Páginas focadas em conversão: rápidas, diretas, feitas pra transformar visita em cliente.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M3 10.5 12 3l9 7.5"/>
+                <path d="M5 9.5V21h14V9.5"/>
+                <path d="M10 21v-6h4v6"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Sites Institucionais</h3>
+            <p class="card__text">Presença profissional completa pra sua empresa ou marca pessoal, com a sua identidade visual.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M3 6h18l-1.5 12.5a2 2 0 0 1-2 1.5H6.5a2 2 0 0 1-2-1.5L3 6z"/>
+                <path d="M8 6V5a4 4 0 0 1 8 0v1"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Lojas Virtuais</h3>
+            <p class="card__text">E-commerce simples e funcional pra você vender online sem dor de cabeça com a parte técnica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFÓLIO ===== -->
+    <section class="section section--alt" id="portfolio">
+      <div class="container">
+        <p class="section__eyebrow">Trabalhos</p>
+        <h2 class="section__title">Portfólio</h2>
+        <p class="section__lead">
+          Estou começando a documentar meus projetos aqui. Assim que os primeiros
+          sites forem entregues, eles aparecem nesta seção — no formato abaixo.
+        </p>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <article class="project-card project-card--placeholder">
+            <div class="project-card__thumb">
+              <span class="project-card__tag">Em breve</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Próximo projeto</h3>
+              <p class="project-card__text">Reservado pro primeiro case de sucesso da Elite Tech.</p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--placeholder">
+            <div class="project-card__thumb">
+              <span class="project-card__tag">Em breve</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Próximo projeto</h3>
+              <p class="project-card__text">Espaço reservado pra mostrar um site institucional ou landing page.</p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--placeholder">
+            <div class="project-card__thumb">
+              <span class="project-card__tag">Em breve</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Próximo projeto</h3>
+              <p class="project-card__text">Espaço reservado pra uma loja virtual ou projeto autoral.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__text">
+          <p class="section__eyebrow">Quem faz</p>
+          <h2 class="section__title">Sobre a Elite Tech</h2>
+          <p class="about__paragraph">
+            A Elite Tech nasceu de uma ideia simples: todo negócio merece um site
+            que representa o esforço de quem construiu a marca. Aqui, cada projeto
+            é tratado como se fosse o único — com atenção real ao que o cliente
+            precisa, sem enrolação e sem gambiarra.
+          </p>
+          <p class="about__paragraph">
+            Trabalho sozinho, do primeiro contato até a entrega final, o que significa
+            comunicação direta com quem realmente constrói o seu site — sem
+            intermediários.
+          </p>
+
+          <ul class="about__list">
+            <li>Atendimento direto, sem burocracia</li>
+            <li>Sites rápidos, responsivos e otimizados</li>
+            <li>Preço justo pra quem está começando ou crescendo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="section section--alt" id="contato">
+      <div class="container contact">
+        <p class="section__eyebrow">Vamos conversar</p>
+        <h2 class="section__title">Bora tirar seu site do papel?</h2>
+        <p class="section__lead">
+          Me chama e me conta sua ideia. Eu respondo rápido e já te digo o
+          caminho mais direto pra colocar seu site no ar.
+        </p>
+
+        <div class="contact__actions">
+          <button type="button" class="btn btn--primary btn--lg" data-open-form>
+            Preencher formulário do projeto
+          </button>
+          <a href="mailto:adrian.junior.dev@gmail.com" class="btn btn--ghost btn--lg">
+            adrian.junior.dev@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="Elite Tech" class="footer__logo">
+        <p class="footer__text">&copy; <span id="year"></span> Elite Tech — Desenvolvimento Web. Todos os direitos reservados.</p>
+      </div>
+
+      <div class="footer__social">
+        <a href="https://www.instagram.com/elitetech_oficial01" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Elite Tech" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.2" cy="6.8" r="1"/>
+          </svg>
+        </a>
+      </div>
+      <div class="footer__admin">
+        <a href="admin.html" class="admin-link" aria-label="Painel admin">Painel admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL: FORMULÁRIO DE BRIEFING ===== -->
+  <div class="modal" id="formModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-form></div>
+
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+      <button type="button" class="modal__close" data-close-form aria-label="Fechar formulário">&times;</button>
+
+      <div class="modal__scroll">
+        <p class="section__eyebrow">Briefing do projeto</p>
+        <h2 class="modal__title" id="formTitle">Me conta como você imagina seu site</h2>
+        <p class="modal__subtitle">
+          Preencha com o máximo de detalhe possível. Isso já monta um e-mail
+          pronto pra <strong>adrian.junior.dev@gmail.com</strong> — é só revisar e enviar.
+        </p>
+
+        <form id="briefingForm" novalidate>
+          <div class="field">
+            <label for="f_nome">Nome completo *</label>
+            <input type="text" id="f_nome" name="nome" required autocomplete="name">
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f_email">Seu e-mail *</label>
+              <input type="email" id="f_email" name="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="f_telefone">Telefone (opcional)</label>
+              <input type="tel" id="f_telefone" name="telefone" autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f_empresa">Nome do negócio / marca *</label>
+            <input type="text" id="f_empresa" name="empresa" required>
+          </div>
+
+          <div class="field">
+            <label for="f_tipo">Tipo de site *</label>
+            <select id="f_tipo" name="tipo" required>
+              <option value="" disabled selected>Selecione uma opção</option>
+              <option value="Landing Page">Landing Page</option>
+              <option value="Site institucional">Site institucional</option>
+              <option value="Loja virtual (e-commerce)">Loja virtual (e-commerce)</option>
+              <option value="Portfólio pessoal">Portfólio pessoal</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="f_descricao">Descreva seu projeto *</label>
+            <textarea id="f_descricao" name="descricao" rows="4" required
+              placeholder="Conte sobre o seu negócio, o objetivo do site, referências que você gosta, cores da marca, etc."></textarea>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f_prazo">Prazo desejado</label>
+              <select id="f_prazo" name="prazo">
+                <option value="Sem pressa">Sem pressa</option>
+                <option value="Até 2 semanas">Até 2 semanas</option>
+                <option value="Até 1 mês">Até 1 mês</option>
+                <option value="Urgente">Urgente</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f_orcamento">Orçamento estimado</label>
+              <select id="f_orcamento" name="orcamento">
+                <option value="Ainda não sei">Ainda não sei</option>
+                <option value="Até R$500">Até R$500</option>
+                <option value="R$500 – R$1.500">R$500 – R$1.500</option>
+                <option value="R$1.500 – R$3.000">R$1.500 – R$3.000</option>
+                <option value="Acima de R$3.000">Acima de R$3.000</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="modal__actions">
+            <button type="submit" class="btn btn--primary btn--lg">Enviar por e-mail</button>
+            <button type="button" class="btn btn--ghost" id="copyBriefing">Copiar resumo</button>
+          </div>
+
+          <p class="modal__hint" id="formHint" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

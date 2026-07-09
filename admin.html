@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel Admin — Elite Tech</title>
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <div class="admin-wrap">
+    <img src="assets/logo.png" alt="Elite Tech" class="admin-logo">
+
+    <div class="admin-card">
+      <h2>Acesso ao painel</h2>
+      <p class="hint">
+        Cole seu <strong>GitHub Personal Access Token</strong> pra liberar o painel.
+        Ele fica só na memória desta aba — nunca é salvo em lugar nenhum.
+        <a href="https://github.com/settings/tokens?type=beta" target="_blank" rel="noopener">Criar um token aqui →</a>
+      </p>
+
+      <div class="field">
+        <label for="tokenInput">Token (fine-grained, com permissão de leitura/escrita em "Contents")</label>
+        <input type="password" id="tokenInput" placeholder="github_pat_xxxxxxxxxxxx" autocomplete="off">
+      </div>
+
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="connectBtn">Conectar</button>
+      </div>
+
+      <p class="status-box" id="connectStatus"></p>
+    </div>
+
+    <div class="admin-card" id="formCard" style="display:none;">
+      <h2>Adicionar novo projeto</h2>
+      <p class="hint">Preencha os dados e o print do site. Ele já aparece no portfólio do site principal em ~1 minuto.</p>
+
+      <form id="projectForm">
+        <div class="field">
+          <label for="p_nome">Nome do projeto *</label>
+          <input type="text" id="p_nome" required placeholder="Ex: Barbearia Navalha de Ouro">
+        </div>
+
+        <div class="field">
+          <label for="p_descricao">Descrição curta *</label>
+          <textarea id="p_descricao" rows="3" required placeholder="Ex: Site institucional com agendamento online e cardápio de serviços."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="p_imagem">Print do site (JPG ou PNG) *</label>
+          <input type="file" id="p_imagem" accept="image/*" required>
+        </div>
+
+        <div class="modal__actions">
+          <button type="submit" class="btn btn--primary" id="submitBtn">Publicar projeto</button>
+        </div>
+
+        <p class="status-box" id="formStatus"></p>
+      </form>
+    </div>
+
+    <div class="admin-card" id="listCard" style="display:none;">
+      <h2>Projetos publicados</h2>
+      <p class="hint">Clique em excluir pra remover um projeto do portfólio.</p>
+      <div class="admin-list" id="adminList"></div>
+    </div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

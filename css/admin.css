@@ -1,0 +1,94 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.admin-wrap {
+  width: 100%;
+  max-width: 640px;
+}
+
+.admin-logo {
+  height: 40px;
+  margin-bottom: 28px;
+  display: block;
+}
+
+.admin-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin-bottom: 28px;
+}
+
+.admin-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 0 0 8px;
+}
+
+.admin-card p.hint {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin: 0 0 22px;
+}
+
+.admin-card p.hint a { color: var(--purple-soft); text-decoration: underline; }
+
+.status-box {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  display: none;
+}
+
+.status-box.show { display: block; }
+.status-box.ok { background: rgba(39, 201, 63, 0.1); border: 1px solid rgba(39, 201, 63, 0.35); color: #6bdc7f; }
+.status-box.err { background: rgba(255, 59, 92, 0.1); border: 1px solid rgba(255, 59, 92, 0.35); color: var(--red-soft); }
+.status-box.loading { background: rgba(155, 92, 255, 0.1); border: 1px solid var(--border); color: var(--purple-soft); }
+
+.admin-list { display: flex; flex-direction: column; gap: 14px; }
+
+.admin-item {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.admin-item img {
+  width: 64px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.admin-item__info { flex: 1; min-width: 0; }
+.admin-item__info strong { display: block; font-size: 0.9rem; }
+.admin-item__info span { display: block; font-size: 0.8rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.admin-item__delete {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--red-soft);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.admin-item__delete:hover { border-color: var(--red); }
+
+.admin-empty { color: var(--muted); font-size: 0.9rem; }
+
+.field-full { grid-column: 1 / -1; }
