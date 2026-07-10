@@ -82,6 +82,55 @@ img { max-width: 100%; display: block; }
   z-index: 1;
 }
 
+/* Confiança / Segurança */
+.trust {
+  padding: 36px 0;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  z-index: 1;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.trust-item svg {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  color: var(--purple-soft);
+  margin-top: 2px;
+}
+
+.trust-item strong {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}
+
+.trust-item span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .trust-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 560px) {
+  .trust-grid { grid-template-columns: 1fr; }
+}
+
 .header {
   position: fixed;
   top: 0; left: 0; right: 0;
@@ -520,26 +569,6 @@ img { max-width: 100%; display: block; }
 .footer__social {
   display: flex;
   gap: 12px;
-}
-
-.footer__admin {
-  display: flex;
-  align-items: center;
-}
-
-.admin-link {
-  color: var(--muted);
-  font-size: 0.85rem;
-  border: 1px solid transparent;
-  padding: 8px 12px;
-  border-radius: 8px;
-  transition: border-color .15s ease, color .15s ease, transform .15s ease;
-}
-
-.admin-link:hover {
-  color: var(--text);
-  border-color: var(--purple);
-  transform: translateY(-2px);
 }
 
 .social-link {
